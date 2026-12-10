@@ -15,6 +15,14 @@ Each write-up says what was affected, what the bug could do, how it was fixed, a
 | Dec 2026 | UK AISI Inspect (`.eval` logs) | Reading a log's header could expand a small file into gigabytes of memory (denial of service) | [0.3.297](https://pypi.org/project/inspect-ai/0.3.297/) via [#6909](https://github.com/UKGovernmentBEIS/inspect_ai/pull/6909) | — | Named in #6909 (shared) | [Read](2026/inspect-ai-eval-header-zip-bomb.md) |
 | Dec 2026 | SecureDrop Workstation | During the 2.0.0 upgrade, catch-all qrexec denies stopped matching existing VMs until they were retagged (hardening; no security impact per FPF) | `main` via [#2033](https://github.com/freedomofpress/securedrop-workstation/pull/2033); unreleased, milestone 2.0.0 | — | Fix PR author, [#2032](https://github.com/freedomofpress/securedrop-workstation/issues/2032) reporter | [Read](2026/securedrop-workstation-upgrade-policy-window.md) |
 
+## Other fixes I've written up
+
+Not security bugs, but fixes worth explaining.
+
+| Date | Project | Bug | Fixed in | Write-up |
+|---|---|---|---|---|
+| Dec 2026 | UK AISI Inspect (`model_graded_qa`) | With custom grading instructions, a grader reply of `GRADE: Cannot determine` was scored as correct | `main` via [#6834](https://github.com/UKGovernmentBEIS/inspect_ai/pull/6834) | [Read](2026/inspect-ai-grader-cannot-determine.md) |
+
 More coming as fixes ship.
 
 Sunny Raghvendra Singh ([@beartester34](https://github.com/beartester34))
